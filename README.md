@@ -38,6 +38,7 @@
   <img src="https://img.shields.io/badge/VS_Code-9c8ce2?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Figma-9599e9?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Clip_Studio_Paint-8fa7f0?style=for-the-badge&logo=clipstudiopaint&logoColor=white" alt="Clip Studio Paint" />
+  <img src="https://img.shields.io/badge/Markdown-89b5f7?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </p>
 
 ---
