@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=DA627D&center=true&vCenter=true&width=450&lines=console.log%28%22Bienvenid@~%22%29;Dise%C3%B1o%2C+programo+y+repito;%E2%B8%9C%28%EF%BD%A1%CB%83+%E1%B5%95+%CB%82+%29%E2%B8%9D%E2%99%A1" alt="Frase animada" />
 </p>
 
-<h2 align="center">Donde el diseño se combina con el desarrollo 🎨🖥️🌸</h2>
+<h2 align="center">Donde la ilustración se combina con el desarrollo 🎨🖥️🌸</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ilustración-da627d?style=for-the-badge" alt="Ilustración" />
